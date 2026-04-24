@@ -1,0 +1,15 @@
+Role & Task:
+Act as an expert Python developer and UI/UX designer. Write a complete, standalone Python desktop application using the customtkinter library. The application is an Aeronautical Decision Making (ADM) and Risk Management tool.UI/UX Requirements:Modern UI with dark-mode enabled by default.Use large, touch-friendly buttons for all inputs (simulate a cockpit tablet interface).Structure the pre-flight sequence as a Step-by-Step Wizard (Stepper).Provide a persistent, highly visible "Emergency / Report Hazard" button on the main dashboard for in-flight operations.Core Logic & Flow:Phase 1: Pre-flight Wizard (Go / No-Go Decision)
+* Step 1: IMSAFE Checklist:
+* Create interactive toggle buttons to rate the severity (Low, Medium, High) of 6 factors: Illness , Medication , Stress , Alcohol , Fatigue , and Emotion.
+* Strict Rule: If any factor is selected as 'High', automatically flag the assessment as 'No-Go' and display a warning. High stress must be handled as a risk multiplier.
+* Step 2: PAVE Checklist:
+* Only accessible if IMSAFE passes.
+* Assess four categories using checkboxes: Pilot readiness , Aircraft airworthiness and capabilities , enVironment (weather, TFRs) , and External Pressures.
+* Generate a final "Cleared for Flight" status based on inputs.Phase 2: In-Flight Dashboard (DECIDE Model )After passing the pre-flight wizard, open the main dashboard.When the "Report Hazard" button is clicked, open a logical modal window guiding the user through the 6 elements of the enhanced DECIDE framework:
+1.  Detect: Text input to log the recognized change or deviation.
+2.  Evaluate: Dropdowns/Buttons to rate Severity and Likelihood.
+3.  Consider: Text areas to generate at least three workable alternatives.
+4.  Integrate: Align mitigations with aircraft limits and external constraints.
+5.  Decide: A clear yes/no commitment to one course of action.
+6.  Execute & Reassess: A final confirmation button that logs the event to a local SQLite database or simple text file for continuous feedback.Provide the entire Python code in one cohesive block. After the code, provide the exact terminal commands required to install dependencies and package this script into a single, distributable .exe file using PyInstaller.
